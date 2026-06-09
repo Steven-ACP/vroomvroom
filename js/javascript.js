@@ -1,6 +1,7 @@
 let characters = {
     wrangler: {
         name: "2026 Jeep Wrangler 2-Door Sport",
+        photo:"jeepwrangler.avif",
         make: "Make: Jeep",
 model: "Model: Wrangler",
 year:"Year: 2026",
@@ -21,20 +22,25 @@ seatingCapacity:"Seating Capacity: 4",
     
     wranglerfour: {
         name:"2026 WRANGLER 4-DOOR SAHARA",
-make: "Make: Jeep",
+photo:"jeepwrangler4door.avif",
+        make: "Make: Jeep",
 model:"Model: Wrangler",
 year:"Year: 2026",
 category:  "Category: Compact SUV", 
 color:"Colors: White, Red, Blue, Green, Silver, Black, Grey, Lime, Brown, Purple, Orange",
 price:"Price: Starting at 48,910",
-photo:"jeepwrangler4.avif",
+photo:"jeepwrangler4door.avif",
 fuelType:  "Fuel Type: Regular",
 horsepower:"Horsepower: 285",
 seatingCapacity:"Seating Capacity: 5",
+describe: function (){
+            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+        }
     },
 
     compass: {
         name:"2026 COMPASS LATITUDE 4X4",
+        photo:"jeepcompass.avif",
 make: "Make: Jeep",
 model:"Model: Compass",
 year:"Year: 2026",
@@ -45,10 +51,14 @@ photo:"",
 fuelType:  "Fuel Type: Regular",
 horsepower:"Horsepower: 200",
 seatingCapacity:"Seating Capacity: 5",
+describe: function (){
+            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+        }
     },
     
     cherokee: {
         name:"2026 CHEROKEE 4X4",
+        photo:"jeepcherokee.avif",
 make: "Make: Jeep",
 model:"Model: Cherokee",
 year:"Year: 2026",
@@ -59,11 +69,15 @@ photo:"",
 fuelType:  "Fuel Type: Regular",
 horsepower:"Horsepower: 210",
 seatingCapacity:"Seating Capacity: 5",
+describe: function (){
+            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+        }
     },
 
 
 wagoneer: {
         name:"2026 GRAND WAGONEER 4X2",
+        photo:"grandwagoneer.avif",
         make: "Make: Jeep",
 model:"Model: Wagoneer",
 year:"Year: 2026",
@@ -74,6 +88,9 @@ photo:"",
 fuelType:  "Fuel Type: Plus",
 horsepower:"Horsepower: 420",
 seatingCapacity:"Seating Capacity: 7",
+describe: function (){
+            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+        }
 },
 };
 
@@ -86,13 +103,14 @@ document.getElementById('btn5').addEventListener('click', showWagoneer);
 function showWrangler
 () {
                 document.getElementById('name').textContent = characters.wrangler.name;
+                    document.getElementById('photo').src = characters.wrangler.photo;
                 document.getElementById('make').textContent = characters.wrangler.make;
                 document.getElementById('model').textContent = characters.wrangler.model;
                 document.getElementById('year').textContent = characters.wrangler.year;
                 document.getElementById('category').textContent = characters.wrangler.category;
                  document.getElementById('color').textContent = characters.wrangler.color;
                 document.getElementById('price').textContent = characters.wrangler.price;
-                document.getElementById('photo').src = characters.wrangler.photo;
+            
                 document.getElementById('fuelType').textContent = characters.wrangler.fuelType;
                 document.getElementById('horsepower').textContent = characters.wrangler.horsepower;
                  document.getElementById('seatingCapacity').textContent = characters.wrangler.seatingCapacity;
@@ -101,13 +119,14 @@ function showWrangler
 
             function showWranglerfour() {
                 document.getElementById('name').textContent = characters.wranglerfour.name;
+                 document.getElementById('photo').src = characters.wranglerfour.photo;
                  document.getElementById('make').textContent = characters.wranglerfour.make;
                 document.getElementById('model').textContent = characters.wranglerfour.model;
                 document.getElementById('year').textContent = characters.wranglerfour.year;
                 document.getElementById('category').textContent = characters.wranglerfour.category;
                  document.getElementById('color').textContent = characters.wranglerfour.color;
                 document.getElementById('price').textContent = characters.wranglerfour.price;
-                document.getElementById('photo').src = characters.wranglerfour.photo;
+               
                 document.getElementById('fuelType').textContent = characters.wranglerfour.fuelType;
                 document.getElementById('horsepower').textContent = characters.wranglerfour.horsepower;
                  document.getElementById('seatingCapacity').textContent = characters.wranglerfour.seatingCapacity;
@@ -121,7 +140,7 @@ function showWrangler
                 document.getElementById('category').textContent = characters.compass.category;
                  document.getElementById('color').textContent = characters.compass.color;
                 document.getElementById('price').textContent = characters.compass.price;
-                document.getElementById('photo').textContent = characters.compass.photo;
+                document.getElementById('photo').src = characters.compass.photo;
                 document.getElementById('fuelType').textContent = characters.compass.fuelType;
                 document.getElementById('horsepower').textContent = characters.compass.horsepower;
                  document.getElementById('seatingCapacity').textContent = characters.compass.seatingCapacity;
@@ -135,7 +154,7 @@ function showWrangler
                 document.getElementById('category').textContent = characters.cherokee.category;
                  document.getElementById('color').textContent = characters.cherokee.color;
                 document.getElementById('price').textContent = characters.cherokee.price;
-                document.getElementById('photo').textContent = characters.cherokee.photo;
+                document.getElementById('photo').src = characters.cherokee.photo;
                 document.getElementById('fuelType').textContent = characters.cherokee.fuelType;
                 document.getElementById('horsepower').textContent = characters.cherokee.horsepower;
                  document.getElementById('seatingCapacity').textContent = characters.cherokee.seatingCapacity;
@@ -149,7 +168,7 @@ function showWrangler
                 document.getElementById('category').textContent = characters.wagoneer.category;
                  document.getElementById('color').textContent = characters.wagoneer.color;
                 document.getElementById('price').textContent = characters.wagoneer.price;
-                document.getElementById('photo').textContent = characters.wagoneer.photo;
+                document.getElementById('photo').src = characters.wagoneer.photo;
                 document.getElementById('fuelType').textContent = characters.wagoneer.fuelType;
                 document.getElementById('horsepower').textContent = characters.wagoneer.horsepower;
                  document.getElementById('seatingcapacity').textContent = characters.wagoneer.seatingCapacity;
