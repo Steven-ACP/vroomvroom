@@ -8,13 +8,13 @@ year:"Year: 2026",
 category:  "Category: Compact SUV / 4x4", 
 color:"Colors: White, Red, Blue, Green, Silver, Black, Grey, Lime, Brown, Purple, Orange",
 price:"Price: Starting at 36,035",
-photo:"",
+photo:"jeepwrangler-removebg-preview.png",
 fuelType:  "Fuel Type: Regular",
 horsepower:"Horsepower: 285",
 seatingCapacity:"Seating Capacity: 4",
 
         describe: function (){
-            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+            return `The 2026 Jeep Wrangler Sport (2-Door) is an iconic, compact 4x4 SUV combining legendary trail capability with an affordable entry point. Starting around $36,035 MSRP, it seats four and features removable doors and roof panels. It balances rugged off-road hardware with modern tech, including a massive 12.3-inch touchscreen and smartphone integration.`
         }
         },
     
@@ -29,12 +29,12 @@ year:"Year: 2026",
 category:  "Category: Compact SUV", 
 color:"Colors: White, Red, Blue, Green, Silver, Black, Grey, Lime, Brown, Purple, Orange",
 price:"Price: Starting at 48,910",
-photo:"jeepwrangler4door.avif",
+photo:"jeepwrangler4door-removebg-preview.png",
 fuelType:  "Fuel Type: Regular",
 horsepower:"Horsepower: 285",
 seatingCapacity:"Seating Capacity: 5",
 describe: function (){
-            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+            return `The 2026 Jeep Wrangler Sport 4-Door is the rugged, entry-level, four-door model of the iconic off-roader. Starting around an MSRP of $36,035, it delivers authentic 4x4 capability, removable doors, and a versatile open-air design, all powered by a standard 2.0L turbocharged engine and an 8-speed automatic transmission.`
         }
     },
 
@@ -47,30 +47,30 @@ year:"Year: 2026",
 category: "Category: Compact SUV",  
 color:"Colors: White, Blue, Red, Black, Cyan, Orange, Silver",
 price:"Price: Starting at 29,550",
-photo:"", 
+photo:"jeepcompass-removebg-preview.png", 
 fuelType:  "Fuel Type: Regular",
 horsepower:"Horsepower: 200",
 seatingCapacity:"Seating Capacity: 5",
 describe: function (){
-            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+            return `The 2026 Jeep Compass Latitude 4x4 is a highly capable and value-packed compact SUV. Standard with all-wheel drive and a punchy turbocharged engine, it seamlessly blends everyday urban drivability with rugged, all-weather off-road capability.`
         }
     },
     
     cherokee: {
         name:"2026 CHEROKEE 4X4",
-        photo:"jeepcherokee.avif",
+        photo:"jeepcherokee.png",
 make: "Make: Jeep",
 model:"Model: Cherokee",
 year:"Year: 2026",
 category:  "Category: Mid-size SUV", 
 color:"Color: White, Red, Blue, Black, Silver, Brown, Grey ",
 price:"Price: Staring at 35,000",
-photo:"",
+photo:"jeepcherokee-removebg-preview.png",
 fuelType:  "Fuel Type: Regular",
 horsepower:"Horsepower: 210",
 seatingCapacity:"Seating Capacity: 5",
 describe: function (){
-            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+            return `The redesigned 2026 Jeep Cherokee 4x4 returns as a midsize SUV featuring a standard Turbo Hybrid powertrain. It pairs a 1.6L turbocharged engine with dual electric motors for 210 horsepower, achieving an EPA-estimated 37 combined MPG and a 3,500-pound towing capacity. It blends rugged, boxy styling with modern tech.`
         }
     },
 
@@ -84,12 +84,12 @@ year:"Year: 2026",
 category:   "Category: Full-size Luxury SUV",
 color:"Color: White, Red, Blue, Brown, Cyan, Black, Silver",
 price:"Price: Starting at 63,995",
-photo:"",
+photo:"grandwagoneer-removebg-preview.png",
 fuelType:  "Fuel Type: Plus",
 horsepower:"Horsepower: 420",
 seatingCapacity:"Seating Capacity: 7",
 describe: function (){
-            return `${this.name} Is leader of the Phantom Theives, he besowes the power of Arsene, the pilger of twilight. He had to move away to Tokyo over a crime that he never committed. He will change the hearts of all who did bad.`
+            return `The 2026 Grand Wagoneer 4X2 is a premium full-size SUV that pairs luxurious comfort with a powerful twin-turbo engine. Starting around the mid-$60,000s, it features a 3.0L Hurricane I6 engine making 420 HP, offers seating for up to 7 passengers, and provides a maximum towing capacity of 6,210 lbs.`
         }
 },
 };
